@@ -1,0 +1,4 @@
+<FilesMatch "\.(mp4|mov|avi|mkv)$">
+    ForceType application/octet-stream
+    Header set Content-Disposition attachment
+</FilesMatch>
